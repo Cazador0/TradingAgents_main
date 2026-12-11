@@ -1,0 +1,11 @@
+{
+  "version": "1.19.0",
+  "covered": [
+    "docker",
+    "fastapi",
+    "llm",
+    "python",
+    "science"
+  ],
+  "updated": 1796973257.1368465
+}
